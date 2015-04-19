@@ -30,12 +30,14 @@ Install required gems:
 ```
 bundle install
 ```
-Exit notifu's ENV and run install script:
+Exit notifu's ENV and symlink scripts:
 ```
 exit
-sudo /opt/notifu/app/scripts/install.sh
+sudo ln -nfs /opt/notifu/app/notifu /usr/local/bin/notifu
+sudo ln -nfs /opt/notifu/app/config /etc/notifu
 ```
 Check if notifu was installed successfully:
 ```
 notifu help
 ```
+That's it for installation!
