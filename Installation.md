@@ -1,11 +1,3 @@
-## Requirements
-
-- RVM with ruby **>=2.1.1*
-- Running Sensu monitoring framework
-- Running Syslog on nodes where Notifu will run (optional)
-- ElasticSearch cluster (optional)
-
-## Install
 Create an user called ```notifu``` and select that user:
 ```
 sudo useradd -b /opt --create-home --system --shell /bin/bash notifu
@@ -31,6 +23,7 @@ Install required gems:
 gem install bundler
 bundle install
 rvm alias create notifu 2.1.1@notifu
+rvm wrapper 2.1.1@notifu
 ```
 Exit notifu's ENV and symlink scripts:
 ```
