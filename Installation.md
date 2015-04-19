@@ -8,17 +8,31 @@
 ## Install
 Create an user called ```notifu``` and select that user:
 ```
-sudo useradd -b /opt --system --shell /bin/bash notifu
+sudo useradd -b /opt --create-home --system --shell /bin/bash notifu
 sudo su - notifu
+```
+Install RVM and ruby
+```
+\curl -sSL https://get.rvm.io | bash
+source /opt/notifu/.rvm/scripts/rvm
+rvm install 2.1.1
 ```
 Clone this repository into directory ```app```:
 ```
-
-git clone http://github.com/blufor/notifu.git app && cp app/
+git clone http://github.com/blufor/notifu.git app
 ```
-Run install script:
+Chdir into the ```app``` directory and trust app's .rvmrc (y)
 ```
-scripts/install.sh
+cd app/
+```
+Install required gems:
+```
+bundle install
+```
+Exit notifu's ENV and run install script:
+```
+exit
+sudo /opt/notifu/app/scripts/install.sh
 ```
 Check if notifu was installed successfully:
 ```
