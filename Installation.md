@@ -35,9 +35,7 @@ Exit notifu's ENV and symlink scripts:
 exit
 sudo ln -nfs /opt/notifu/app/notifu /usr/local/bin/notifu
 sudo ln -nfs /opt/notifu/app/config /etc/notifu
+sudo ln -nfs /opt/notifu/app/lib/sensu/handler.rb /etc/sensu/extensions/handlers/notifu.rb
 ```
-Check if notifu was installed successfully:
-```
-notifu help
-```
+
 That's it for installation!
