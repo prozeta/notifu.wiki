@@ -13,9 +13,12 @@ Clone this repository into directory ```app```:
 ```
 git clone http://github.com/blufor/notifu.git app
 ```
-Chdir into the ```app``` directory and trust app's .rvmrc (y) + disable the warning:
+Chdir into the ```app``` directory and trust app's ```.rvmrc``` (by pressing **y**):
 ```
 cd app/
+```
+Now disable the warning:
+```
 rvm rvmrc warning ignore /opt/notifu/app/.rvmrc
 ```
 Install required gems:
