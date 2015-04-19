@@ -3,10 +3,11 @@ If you ran the install script, the handler should already be in its place (```/e
 
 ```json
 {
-  "notifu":
+  "notifu": {
     "host": "localhost",
     "port": 6379,
     "db": 3
+  }
 }
 ```
 
