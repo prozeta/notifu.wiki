@@ -16,6 +16,7 @@ Install RVM and ruby
 \curl -sSL https://get.rvm.io | bash
 source /opt/notifu/.rvm/scripts/rvm
 rvm install 2.1.1
+gem install bundler
 ```
 Clone this repository into directory ```app```:
 ```
