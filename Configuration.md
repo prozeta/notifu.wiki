@@ -10,11 +10,12 @@ If you ran the install script, the handler should already be in its place (```/e
   }
 }
 ```
-
-Place that into a file within ```/etc/sensu/conf.d/``` directory.
+Place that into a file within ```/etc/sensu/conf.d/``` directory. This configuration corresponds to ```redis_queues``` parameter in ```/etc/notifu.yaml``` (see below).
 
 ## Notifu
-Notifu's configuration directory lies within ```/etc/notifu```. Main config file is
+Notifu's configuration directory lies within ```/etc/notifu```. All config files have their own examples.
+
+## Checks
 
 ## ElasticSearch (optional)
 
