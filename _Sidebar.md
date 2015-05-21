@@ -6,6 +6,6 @@
   * [[Processor]]
   * [[Actors]]
 5. [[High-Availability]]
-6. [[Processing analysis]]
+6. [[Analysis]]
 7. [[API]]
 8. [[Monitoring]]
